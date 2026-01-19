@@ -1,0 +1,55 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment folders
+venv/
+env/
+.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Dataset / large files (do not upload sensitive datasets)
+data/
+*.csv
+*.h5
+*.npz
+
+# Streamlit local files
+.streamlit/
+
+# Model files (optional, only if too large or sensitive)
+*.pkl
+*.joblib
+*.h5
+
+# Environment files (contains secrets)
+.env
+.env.*
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Mac specific
+.AppleDouble
+.LSOverride
+
+# Backup files
+*~
